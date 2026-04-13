@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:demo.aviznetworks.com)",
+      "Bash(chmod +x /Users/dora/AUTOMATION/aviz-monitor/setup.sh)",
+      "Bash(/Users/dora/.vscode/extensions/anthropic.claude-code-2.1.101-darwin-arm64/resources/native-binary/claude --help)"
+    ]
+  }
+}
